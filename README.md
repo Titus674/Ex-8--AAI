@@ -1,5 +1,5 @@
-<H4>Name: AHAMADH SULAIMAN M </H4>
-<H4>Reg no: 212224230009</H4>
+<h3>Name: Titus Ratna Kumar Karivella </h3>
+<h3>Register Number:  212224230292</h3>
 <H4>EX. NO.10</H4>
 <H4>DATE: 02/12/2026</H4>
 <H1 ALIGN =CENTER>Implementation of Speech Recognition</H1>
@@ -62,3 +62,4 @@ except Exception as e:
 
 ## Result:
 Thus, we have implemented a program that will transcribe the audio file in the file variable and print the transcribed text on the console, one line at a time.
+](https://github.com/Titus674/Ex-9-AAI.git)
